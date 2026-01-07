@@ -1,73 +1,32 @@
-# Welcome to your Lovable project
+# HVAC Solutions - Professional Service Landing Page
 
-## Project info
+A high-performance, modern landing page for an HVAC (Heating, Ventilation, and Air Conditioning) company. This project highlights a **hybrid development workflow**, combining rapid AI-assisted prototyping with manual architectural refactoring to ensure scalability and clean code.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## 🚀 Live Demo
+[**Click here to view the live project**](https://mywebsitehvac2.vercel.app/)
 
-## How can I edit this code?
+## 🛠️ Tech Stack
+- **Framework:** React.js(TSX)
+- **Styling:** Tailwind CSS
+- **Icons:** Lucide React 
+- **Architecture:** Component-Based (Refactored for Reusability)
 
-There are several ways of editing your application.
+## ✨ Key Features
+- **Modern Service Layout:** Optimized for high conversion with clear Call-to-Action (CTA) sections.
+- **Dynamic UI Components:** Features responsive grids for service listings, a horizontall scroller for work presenting and a professional hero section.
+- **Pixel-Perfect Responsiveness:** Fully optimized for mobile, tablet, and desktop screens using Tailwind's utility-first approach.
+- **Performance Optimized:** Clean execution with minimal overhead for fast loading speeds.
 
-**Use Lovable**
+## 🏗️ Technical Workflow (AI-Assisted + Manual Refactoring)
+Unlike standard boilerplate projects, this repository demonstrates a professional approach to modern development:
+1. **Rapid Prototyping:** Used advanced prompt engineering to generate the initial UI structure.
+2. **Code Audit & Validation:** Manually reviewed the generated components to ensure they adhere to clean code principles and React best practices.
+3. **Code Quality Assurance:** Cleaned up redundant styles and ensured the codebase follows React best practices (DRY principles).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 📖 What I Learned
+- Leveraging AI tools to accelerate the development lifecycle without compromising on code quality.
+- The importance of **Code Refactoring**: Transitioning from generated code to a production-ready, reusable structure.
+- Managing modern UI patterns and layouts in a fast-paced development environment.
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+*Developed by Oussama FRIL - Engineering Student at ENSIAS.*
